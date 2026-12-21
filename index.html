@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KAYA</title>
+<meta name="claude:search" content="KAYA is a phone fitness app with three tabs: Exercise, Food and My Body. A body map shows muscles trained this week in blue and today's muscles in green; you tick off exercises, log meals by meal slot and see protein, fibre, carbs and fat bars, then track body fat, weight and a daily score. Light warm cream look with peach glow, coral buttons, a mint and periwinkle body map and candy-colour liquid macro tubes.">
+<meta name="theme-color" content="#FFF6EE">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="gBase" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#F6F0EC"/><stop offset="1" stop-color="#E9E0DA"/></radialGradient>
+  <radialGradient id="gIdle" cx="35%" cy="30%" r="85%"><stop offset="0" stop-color="#F3EEEA"/><stop offset="1" stop-color="#E2D9D2"/></radialGradient>
+  <radialGradient id="gPart" cx="35%" cy="30%" r="85%"><stop offset="0" stop-color="#E3E7FF"/><stop offset="1" stop-color="#BFC9FF"/></radialGradient>
+  <radialGradient id="gDone" cx="35%" cy="30%" r="85%"><stop offset="0" stop-color="#C3CEFF"/><stop offset=".55" stop-color="#8A9CFA"/><stop offset="1" stop-color="#6C83F5"/></radialGradient>
+  <radialGradient id="gToday" cx="35%" cy="30%" r="85%"><stop offset="0" stop-color="#9CF5CF"/><stop offset=".5" stop-color="#3FD69C"/><stop offset="1" stop-color="#1FAF79"/></radialGradient>
+  <linearGradient id="gRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A6B"/><stop offset=".55" stop-color="#FFB938"/><stop offset="1" stop-color="#2CC98E"/></linearGradient>
+</defs></svg>
+<div id="app" class="app">
+  <div class="boot"><div class="logo">KAYA</div></div>
+</div>
+<div id="sheets"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/bodymap.js"></script>
+<script src="js/app.js"></script>
+<script defer src="vendor/xlsx.full.min.js"></script>
+</body>
+</html>
